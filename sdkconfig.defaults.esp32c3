@@ -1,0 +1,9 @@
+# ESP32-C3 overrides, loaded on top of sdkconfig.defaults
+
+# Logs over the native USB port
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# The S3 release build used 1024; 512 can reject browser requests
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
